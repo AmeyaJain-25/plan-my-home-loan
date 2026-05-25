@@ -8,6 +8,44 @@ This is a fully **VIBE CODED** project, built end-to-end through iterative promp
 
 Try it here: [https://plan-my-home-loan.web.app/](https://plan-my-home-loan.web.app/)
 
+<p align="center">
+  <img width="860" alt="PlanMyHomeLoan landing page hero and pain points" src="https://github.com/user-attachments/assets/24c9d762-83aa-4291-b251-d4985cd686be" />
+</p>
+
+
+## What We Built
+
+<table>
+  <tr>
+    <td align="center"><strong>EMI Calculator</strong></td>
+    <td align="center"><strong>Prepayment Simulator</strong></td>
+    <td align="center"><strong>What Can I Afford?</strong></td>
+    <td align="center"><strong>Shared Public Report</strong></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="200" alt="EMI Calculator" src="https://github.com/user-attachments/assets/5c7804f0-92b2-416f-a319-958b4faa039e" />
+    </td>
+    <td align="center">
+      <img width="200" alt="Prepayment Simulator" src="https://github.com/user-attachments/assets/a3446262-5e63-4ad5-a7f5-6ed1a977f26e" />
+    </td>
+    <td align="center">
+      <img width="145" alt="What Can I Afford screen 1" src="https://github.com/user-attachments/assets/da1245e2-329f-4550-b439-a0befe30eba0" />
+      <img width="145" alt="What Can I Afford screen 2" src="https://github.com/user-attachments/assets/29d48c0e-8857-42ea-a171-874e70cadb9a" />
+    </td>
+    <td align="center">
+      <img width="200" alt="Shared public report" src="https://github.com/user-attachments/assets/5e89f5e3-28ec-4d4b-9f43-2f15ea6f83c4" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>Share Your Loan Plan</strong><br />
+  <sub>Generate a public read-only link and share the exact scenario.</sub><br /><br />
+  <img width="300" alt="Share your loan plan modal" src="https://github.com/user-attachments/assets/899de98a-1a0b-4909-8f3e-ac92d7cc928e" />
+</p>
+
+
 ## Why We Built It
 
 Typical calculators are too narrow:
