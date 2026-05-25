@@ -2,6 +2,29 @@
   "name": "plan-my-home-loan",
   "private": true,
   "version": "0.0.0",
+  "description": "The home loan math, done right. A no-login React app for Indian home loan planning with conversational onboarding, EMI calculations, prepayment simulation, affordability exploration, and shareable reports.",
+  "keywords": [
+    "home-loan",
+    "home-loan-calculator",
+    "emi-calculator",
+    "mortgage-calculator",
+    "prepayment-simulator",
+    "affordability-calculator",
+    "india",
+    "indian-home-loan",
+    "react",
+    "vite",
+    "firebase"
+  ],
+  "author": "Ameya Jain (AmeyaJain-25)",
+  "homepage": "https://plan-my-home-loan.web.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmeyaJain-25/plan-my-home-loan.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AmeyaJain-25/plan-my-home-loan/issues"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
